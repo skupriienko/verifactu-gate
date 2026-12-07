@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verifactu-xml-hash-gate"
+version = "0.1.0"
+description = "Spain AEAT Veri*factu Alta/Anulacion Chained SHA-256 Record Hash, NIF/CIF Validation, and Verifiable QR XML Gate"
+readme = "README.md"
+authors = [
+  { name = "Serhii Kupriienko", email = "61395455+skupriienko@users.noreply.github.com" }
+]
+license = "Apache-2.0"
+requires-python = ">=3.11"
+keywords = [
+  "verifactu",
+  "aeat",
+  "spain",
+  "sha256",
+  "xml",
+  "nif",
+  "cif",
+  "qr",
+  "e-invoicing",
+  "compliance"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Rust",
+  "Topic :: Office/Business :: Financial :: Accounting",
+  "Typing :: Typed"
+]
+dependencies = []
+
+[project.scripts]
+verifactu-xml-hash-gate = "verifactu_xml_hash_gate.cli:main"
+verifactu-xml-hash-gate-mcp = "verifactu_xml_hash_gate.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+verifactu_xml_hash_gate = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unused_configs = true

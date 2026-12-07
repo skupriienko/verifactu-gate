@@ -1,0 +1,8 @@
+[package]
+name = "verifactu_xml_hash_gate_rs"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Zero-dependency Rust core for Spain AEAT Veri*factu NIF/CIF validation and chained SHA-256 record hashing"
+
+[dependencies]
