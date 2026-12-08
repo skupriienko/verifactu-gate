@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import random
 
-from verifactu_xml_hash_gate import (
+from verifactu_gate import (
     AltaRecord,
     build_qr_url,
     compute_alta_hash,

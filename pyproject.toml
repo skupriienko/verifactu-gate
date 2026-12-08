@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "verifactu-xml-hash-gate"
-version = "0.1.0"
-description = "Spain AEAT Veri*factu Alta/Anulacion Chained SHA-256 Record Hash, NIF/CIF Validation, and Verifiable QR XML Gate"
+name = "verifactu-gate"
+version = "0.1.1"
+description = "Prevent Spain AEAT Veri*factu rejections and broken invoice hash chains—deterministic Alta/Anulacion SHA-256 Huella, NIF/CIF/NIE, and QR XML gate."
 readme = "README.md"
 authors = [
   { name = "Serhii Kupriienko", email = "61395455+skupriienko@users.noreply.github.com" }
@@ -39,15 +39,19 @@ classifiers = [
 ]
 dependencies = []
 
+[project.urls]
+Homepage = "https://github.com/skupriienko/verifactu-gate"
+Repository = "https://github.com/skupriienko/verifactu-gate"
+
 [project.scripts]
-verifactu-xml-hash-gate = "verifactu_xml_hash_gate.cli:main"
-verifactu-xml-hash-gate-mcp = "verifactu_xml_hash_gate.mcp_server:main"
+verifactu-gate = "verifactu_gate.cli:main"
+verifactu-gate-mcp = "verifactu_gate.mcp_server:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.setuptools.package-data]
-verifactu_xml_hash_gate = ["py.typed"]
+verifactu_gate = ["py.typed"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -64,3 +68,7 @@ select = ["E", "F", "I", "UP", "B", "SIM"]
 python_version = "3.11"
 strict = true
 warn_unused_configs = true
+
+[tool.mutmut]
+paths_to_mutate = ["src/verifactu_gate/"]
+tests_dir = ["tests/"]

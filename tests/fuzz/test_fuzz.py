@@ -5,8 +5,8 @@ from __future__ import annotations
 import json
 import random
 
-from verifactu_xml_hash_gate import validate_nif, validate_verifactu_xml
-from verifactu_xml_hash_gate.mcp_server import MAX_FRAME_BYTES, handle_request
+from verifactu_gate import validate_nif, validate_verifactu_xml
+from verifactu_gate.mcp_server import MAX_FRAME_BYTES, handle_request
 
 
 def test_fuzz_malformed_nifs_never_raise() -> None:

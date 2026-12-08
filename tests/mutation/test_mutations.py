@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from verifactu_xml_hash_gate import (
+from verifactu_gate import (
     AltaRecord,
     compute_alta_hash,
     validate_nif,

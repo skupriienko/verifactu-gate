@@ -1,4 +1,4 @@
-"""CLI entrypoint for verifactu-xml-hash-gate."""
+"""CLI entrypoint for verifactu-gate."""
 
 from __future__ import annotations
 
@@ -22,7 +22,7 @@ from .models import AltaRecord, AnulacionRecord
 
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="verifactu-xml-hash-gate",
+        prog="verifactu-gate",
         description="Spain AEAT Veri*factu Chained SHA-256, NIF/CIF, and QR XML Gate",
     )
     sub = parser.add_subparsers(dest="command", required=True)

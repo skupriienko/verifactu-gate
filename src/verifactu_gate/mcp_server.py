@@ -1,4 +1,4 @@
-"""MCP 2026-07-28 stdio JSON-RPC 2.0 server for verifactu-xml-hash-gate."""
+"""MCP 2026-07-28 stdio JSON-RPC 2.0 server for verifactu-gate."""
 
 from __future__ import annotations
 
@@ -237,7 +237,7 @@ def handle_request(raw_line: str) -> dict[str, Any] | None:
                 "protocolVersion": MCP_PROTOCOL_VERSION,
                 "capabilities": {"tools": {"listChanged": False}},
                 "serverInfo": {
-                    "name": "verifactu-xml-hash-gate-mcp",
+                    "name": "verifactu-gate-mcp",
                     "version": __version__,
                 },
             },
@@ -293,7 +293,7 @@ def serve_stdio(stdin: TextIO = sys.stdin, stdout: TextIO = sys.stdout) -> int:
 
 
 def main() -> int:
-    """Entrypoint for verifactu-xml-hash-gate-mcp."""
+    """Entrypoint for verifactu-gate-mcp."""
     return serve_stdio()
 
 

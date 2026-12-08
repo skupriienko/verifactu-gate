@@ -7,7 +7,7 @@ import hmac
 
 import pytest
 
-from verifactu_xml_hash_gate import (
+from verifactu_gate import (
     AltaRecord,
     AnulacionRecord,
     build_qr_url,

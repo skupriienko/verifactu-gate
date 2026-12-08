@@ -7,9 +7,9 @@ import json
 import subprocess
 from pathlib import Path
 
-from verifactu_xml_hash_gate import compute_alta_hash
-from verifactu_xml_hash_gate.cli import main as cli_main
-from verifactu_xml_hash_gate.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
+from verifactu_gate import compute_alta_hash
+from verifactu_gate.cli import main as cli_main
+from verifactu_gate.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
 
 
 def test_integration_cli_end_to_end(tmp_path: Path, capsys: object) -> None:

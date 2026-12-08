@@ -1,4 +1,4 @@
-"""Open-core dual-contour license guard for verifactu-xml-hash-gate."""
+"""Open-core dual-contour license guard for verifactu-gate."""
 
 from __future__ import annotations
 
