@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.1.2] - 2026-12-12
+
+### Changed
+- Standardized CI matrix, packaging floors, 5-tier smoke tests, and release hygiene.
+
 ## [0.1.1] - 2026-12-08
 
 - Renamed repository and distribution package from `verifactu-xml-hash-gate` (`verifactu_xml_hash_gate`) to `verifactu-gate` (`verifactu_gate`).
