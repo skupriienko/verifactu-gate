@@ -1,4 +1,4 @@
-"""Example: Validate Spanish NIF/CIF, build a chained Veri*factu Alta/Anulacion hash chain, and verify."""
+"""Example: Validate Spanish NIF/CIF, build a chained Veri*factu Alta/Anulacion hash chain, and verify."""  # noqa: E501
 
 from __future__ import annotations
 
@@ -16,7 +16,7 @@ from verifactu_gate import (
 def main() -> None:
     nif_res = validate_nif("B12345674")
     print(f"nif={nif_res.normalized} kind={nif_res.kind} valid={nif_res.valid}")
-    assert nif_res.valid
+    assert nif_res.valid  # noqa: S101
 
     h1 = compute_alta_hash(
         nif_emisor=nif_res.normalized,
@@ -58,7 +58,7 @@ def main() -> None:
 
     chain_res = verify_chain([rec1, rec2])
     print(f"chain_valid={chain_res.valid} record_count={chain_res.record_count}")
-    assert chain_res.valid
+    assert chain_res.valid  # noqa: S101
 
     qr = build_qr_url(
         nif=nif_res.normalized,

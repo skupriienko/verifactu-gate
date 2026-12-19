@@ -5,9 +5,7 @@ from __future__ import annotations
 from dataclasses import asdict, dataclass, field
 from typing import Any
 
-VALID_TIPO_FACTURA: frozenset[str] = frozenset(
-    {"F1", "F2", "F3", "R1", "R2", "R3", "R4", "R5"}
-)
+VALID_TIPO_FACTURA: frozenset[str] = frozenset({"F1", "F2", "F3", "R1", "R2", "R3", "R4", "R5"})
 
 
 @dataclass(frozen=True, slots=True)

@@ -160,9 +160,7 @@ def test_verify_chain_alta_then_anulacion() -> None:
     h1 = compute_alta_hash(
         "B12345674", "F-1", "07-12-2026", "F1", "21.00", "121.00", "", "2026-12-07T10:00:00+01:00"
     )
-    h2 = compute_anulacion_hash(
-        "B12345674", "F-1", "07-12-2026", h1, "2026-12-07T11:00:00+01:00"
-    )
+    h2 = compute_anulacion_hash("B12345674", "F-1", "07-12-2026", h1, "2026-12-07T11:00:00+01:00")
     res = verify_chain(
         [
             AltaRecord(

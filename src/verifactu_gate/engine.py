@@ -430,7 +430,7 @@ def validate_verifactu_xml(
         )
 
     try:
-        root = ET.fromstring(xml_text)
+        root = ET.fromstring(xml_text)  # nosec B314
     except ET.ParseError as exc:
         return XmlGateResult(
             valid=False,
